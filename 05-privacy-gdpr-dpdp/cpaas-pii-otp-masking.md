@@ -22,13 +22,13 @@ Campaign logs and service message payloads across the CPaaS platform exposed sen
 ## 5. Security & Control Architecture Flow
 ```mermaid
 flowchart LR
-    A[Raw Campaign / Transactional Payload\nMSISDN: +919876544821 | OTP: 839201] --> B[Data Classification & Masking Engine]
-    B --> C[Dynamic Masking Rules\nMSISDN -> +91-XXXXXX4821\nOTP -> ******]
-    C --> D[UI Dashboards & CSV Exports]
-    C --> E[Operational RCA Logs\nTail Digits & Correlation ID Preserved]
+    A["Raw Campaign / Transactional Payload<br>MSISDN: +919876544821 - OTP: 839201"] --> B["Data Classification & Masking Engine"]
+    B --> C["Dynamic Masking Rules<br>MSISDN -> +91-XXXXXX4821<br>OTP -> ******"]
+    C --> D["UI Dashboards & CSV Exports"]
+    C --> E["Operational RCA Logs<br>Tail Digits & Correlation ID Preserved"]
     
-    F[User Requests Unmasked View] --> G{RBAC Authorization Check}
-    G -->|Standard Support / Ops| H[Deny - Masked View Enforced]
-    G -->|Authorized Compliance Officer| I[Log Justification & Grant Audited View]
+    F["User Requests Unmasked View"] --> G{"RBAC Authorization Check"}
+    G -->|"Standard Support / Ops"| H["Deny - Masked View Enforced"]
+    G -->|"Authorized Compliance Officer"| I["Log Justification & Grant Audited View"]
 ```
 
