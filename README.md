@@ -25,10 +25,12 @@ Welcome to my Governance, Risk, and Compliance (GRC) portfolio. This repository 
 ---
 
 ## 🛠️ How I Approach GRC (Data-Driven Assurance)
-Too often, GRC becomes a detached box-checking exercise that slows down teams without actually reducing risk. Drawing on 4 years of experience navigating regulated enterprise environments, telecom controls, and fraud governance, I treat compliance as a practical business enabler:
-🎯 **Risk-First Prioritization:** Not every gap carries the same weight. I focus on identifying high-impact vulnerabilities, assigning clear control ownership, and prioritizing remediation based on real business and regulatory risk.
-🔗 **Bridging Policy & Operations:** A policy only works if teams can execute it. I translate dense frameworks—like ISO 27001, NIST CSF 2.0, SOC 2, EU's GDPR and India's DPDP Act—into clear, repeatable workflows that technical and operational teams actually follow.
-📋 **Audit-Ready by Design:** Rather than scrambling before an external review, I structure control evidence, risk registers, and Corrective and Preventive Action (CAPA) trackers with complete traceability from day one.
+Too often, GRC becomes a detached box-checking exercise that slows down teams without actually reducing risk. Drawing on 4 years of experience navigating regulated enterprise environments, telecom controls, and fraud governance, I treat compliance as a **practical business enabler**:
+
+- 🎯 **Risk-First Prioritization:** Not every gap carries the same weight. I focus on identifying high-impact vulnerabilities, assigning clear control ownership, and prioritizing remediation based on real business and regulatory risk.
+- 🔗 **Bridging Policy & Operations:** A policy only works if teams can execute it. I translate dense frameworks—like **ISO 27001, NIST CSF 2.0, SOC 2, EU's GDPR and India's DPDP Act**—into clear, repeatable workflows that technical and operational teams actually follow.
+- 📋 **Audit-Ready by Design:** Rather than scrambling before an external review, I structure control evidence, risk registers, and Corrective and Preventive Action (CAPA) trackers with complete traceability from day one.
+
 
 ---
 
