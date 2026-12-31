@@ -11,9 +11,9 @@ Campaign logs and service message payloads across the CPaaS platform exposed sen
 
 ## 3. Approach & End-to-End SDLC Execution
 - **Data Classification & Sensitivity Tiering:** I audited campaign and transactional message schemas to classify high-risk fields, separating authentication secrets (OTPs) from subscriber identifiers (MSISDNs, names, email addresses).
-- **Partial Masking & Tokenization Rules:** I designed deterministic partial masking rules—preserving the country code and last four digits of mobile numbers (e.g., `+91-XXXXXX4821`) while fully redacting OTP payloads (e.g., `Your OTP is ******`). This approach preserved correlation IDs and tail digits for engineering RCA without exposing complete PII.
-- **Role-Based Unmasking Controls:** I tied unmasking visibility directly to RBAC permissions, ensuring standard operations and support staff viewed masked data by default while restricting unmasked access exclusively to authorized compliance officers under logged justification.
-- **UAT & Log Sanitization Validation:** I executed end-to-end UAT across UI screens, downloadable CSV reports, and backend application logs to verify zero plaintext leakage across all export channels.
+- **Partial Masking Specifications:** I defined deterministic partial masking requirements—retaining the country code and last four digits of mobile numbers (`+91-XXXXXX4821`) while redacting OTP values (`******`)—to enable engineering root cause analysis without exposing full PII.
+- **Role-Based Unmasking Governance:** I designed RBAC visibility rules ensuring standard operations and support teams viewed masked data by default while restricting unmasked access to authorized compliance officers under logged justification.
+- **Security UAT & Export Verification:** I executed end-to-end UAT across UI screens, downloadable CSV reports, and operational log outputs to confirm zero plaintext leakage across all channels.
 
 ## 4. Output & Business Importance
 - **Deliverables:** Automated PII and OTP masking engine, data classification matrix, role-based visibility rules, and sanitized export templates.
