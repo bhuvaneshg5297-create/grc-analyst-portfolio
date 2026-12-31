@@ -18,3 +18,17 @@ Campaign logs and service message payloads across the CPaaS platform exposed sen
 ## 4. Output & Business Importance
 - **Deliverables:** Automated PII and OTP masking engine, data classification matrix, role-based visibility rules, and sanitized export templates.
 - **Business Value:** Eliminated plaintext OTP interception and subscriber PII exposure, achieved compliance with GDPR Article 32 and India's DPDP Act, and preserved full Tier-2 debugging efficiency without compromising subscriber privacy.
+
+## 5. Security & Control Architecture Flow
+```mermaid
+flowchart LR
+    A[Raw Campaign / Transactional Payload\nMSISDN: +919876544821 | OTP: 839201] --> B[Data Classification & Masking Engine]
+    B --> C[Dynamic Masking Rules\nMSISDN -> +91-XXXXXX4821\nOTP -> ******]
+    C --> D[UI Dashboards & CSV Exports]
+    C --> E[Operational RCA Logs\nTail Digits & Correlation ID Preserved]
+    
+    F[User Requests Unmasked View] --> G{RBAC Authorization Check}
+    G -->|Standard Support / Ops| H[Deny - Masked View Enforced]
+    G -->|Authorized Compliance Officer| I[Log Justification & Grant Audited View]
+```
+
