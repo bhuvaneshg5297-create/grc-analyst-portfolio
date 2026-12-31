@@ -18,3 +18,21 @@ The Indian instance of the CPaaS platform included a user-impersonation feature 
 ## 4. Output & Business Importance
 - **Deliverables:** Hardened Privileged Access RBAC matrix, Customer-Approved Step-Up MFA workflow, time-bound JIT session controls, and immutable privileged access audit logs.
 - **Business Value:** Prevented a critical GDPR Article 28 and Article 32 breach across the EU instance, protected live troubleshooting operations, and strengthened enterprise customer trust during security due diligence.
+
+## 5. Security & Control Architecture Flow
+```mermaid
+sequenceDiagram
+    actor Agent as Senior Support Specialist
+    participant CPaaS as CPaaS Admin Module
+    participant Owner as EU Customer Account Owner
+    participant Audit as Immutable PAM Audit Log
+
+    Agent->>CPaaS: Requests Impersonation (Sniff Login)
+    CPaaS->>CPaaS: Verifies Restricted Senior Support RBAC Role
+    CPaaS->>Owner: Dispatches Approval Prompt + Time-Bound OTP
+    Owner-->>CPaaS: Approves Request & Submits OTP
+    CPaaS->>Audit: Logs Agent ID, Tenant ID, Timestamp & Approval ID
+    CPaaS-->>Agent: Grants Scoped, Time-Limited JIT Session
+    Note over Agent,CPaaS: Session Auto-Terminates at Timeout Expiry
+```
+
