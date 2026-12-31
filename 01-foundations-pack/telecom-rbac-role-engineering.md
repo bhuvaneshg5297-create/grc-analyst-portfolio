@@ -17,3 +17,21 @@ A newly launched Roaming Management Portal lacked an access governance framework
 ## 4. Output & Business Importance
 - **Deliverables:** Greenfield RBAC matrix for the Roaming Management Portal, rationalized role taxonomy for the Pricing Tool, SoD guardrail rules, and a zero-downtime user migration runbook.
 - **Business Value:** Eliminated unauthorized tariff manipulation risks, closed audit findings around privilege creep, enforced clean Segregation of Duties, and delivered seamless user transition with zero business downtime.
+
+## 5. Security & Control Architecture Flow
+```mermaid
+flowchart TD
+    subgraph LegacyState [Before: Privilege Creep & SoD Risk]
+        L1[Legacy Over-Privileged User] -->|Single Role| L2[Create Tariff + Approve + Publish to Production]
+    end
+
+    subgraph TargetState [After: Rationalized RBAC & Maker-Checker Guardrails]
+        U1[Commercial Analyst - Maker] -->|Draft Only| M1[Create / Edit Roaming Tariff]
+        M1 -->|Pending Approval Queue| G1{Segregation of Duties Gate}
+        U2[Commercial Manager - Checker] -->|Approve Only| G1
+        G1 -->|Approved & Logged| M2[Publish Tariff to Production]
+    end
+
+    LegacyState -->|Zero-Downtime Role Mapping & UAT| TargetState
+```
+
