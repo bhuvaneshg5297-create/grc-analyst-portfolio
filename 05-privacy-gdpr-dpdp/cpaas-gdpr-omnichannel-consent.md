@@ -19,3 +19,17 @@ Enterprise clients on the CPaaS platform launched high-volume marketing campaign
 - **Deliverables:** Omnichannel Consent & Suppression Engine, automated compliance audit logs, and technical security annexures for enterprise Data Processing Agreements (DPAs).
 - **Business Value:** Eliminated GDPR enforcement exposure (up to €20M under EU regulations), prevented telecom operator spam blocks, and enabled enterprise sales teams to onboard strict EU accounts.
 
+## 5. Security & Control Architecture Flow
+```mermaid
+flowchart TD
+    A[Subscriber Sends STOP / Clicks Unsubscribe] -->|SMS, WhatsApp, RCS, Viber, Email| B[Omnichannel Consent Ingestion Service]
+    B --> C[(Multi-Tenant Consent Store\nScoped by Business Sender ID)]
+    B --> D[(Immutable Compliance Audit Log\nTimestamp + Channel + Sender ID)]
+    
+    E[Enterprise Launches Outbound Campaign] --> F{Real-Time Suppression Gate}
+    C -->|Check Opt-Out Status| F
+    F -->|Opted Out for Sender| G[Drop Message & Log Suppression]
+    F -->|Active Consent Verified| H[Route to Telecom / Messaging Gateway]
+```
+
+
