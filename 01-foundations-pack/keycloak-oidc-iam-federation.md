@@ -18,3 +18,27 @@ Enterprise customers accessing multiple products within our ecosystem maintained
 ## 4. Output & Business Importance
 - **Deliverables:** Production Keycloak OIDC SSO integration, standardized RBAC role-mapping matrix, automated user provisioning and deprovisioning workflows, and centralized IAM audit logs.
 - **Business Value:** Eliminated duplicate credential attack surfaces, guaranteed instant access revocation when customer staff departed, and accelerated multi-product enterprise adoption.
+
+## 5. Security & Control Architecture Flow
+```mermaid
+sequenceDiagram
+    actor User as Enterprise Customer
+    participant PortalA as Primary Product Portal
+    participant KC as Keycloak IAM (IdP)
+    participant CPaaS as CPaaS Portal (OIDC Client)
+
+    User->>PortalA: Authenticates via Keycloak SSO
+    PortalA->>KC: Validates Credentials & Issues Session
+    User->>CPaaS: Switches to CPaaS Portal
+    CPaaS->>KC: OIDC Authorization Request (PKCE)
+    KC-->>CPaaS: Returns Signed JWT (tenant_id + RBAC roles)
+    CPaaS->>CPaaS: Validates JWT Signature & Maps Tenant Permissions
+    CPaaS-->>User: Grants Least-Privilege Access (Zero Local Passwords)
+    
+    Note over PortalA,CPaaS: Single Logout (SLO) Enforcement
+    User->>PortalA: Logs Out / Admin Revokes User
+    PortalA->>KC: Terminates Realm Session
+    KC->>CPaaS: Back-Channel SLO Propagation
+    CPaaS->>CPaaS: Immediately Invalidates Active Token
+```
+
