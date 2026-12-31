@@ -41,6 +41,10 @@ Too often, GRC becomes a detached box-checking exercise that slows down teams wi
 - **[Greenfield RBAC & Legacy Access Migration](./01-foundations-pack/telecom-rbac-role-engineering.md)** — Role engineering, maker-checker SoD guardrails, and zero-downtime user migration for Roaming and Pricing portals (ISO 27001 A 5.18 & SOC 2 CC6.1).
 - **[Privileged Access Governance & Step-Up MFA](./03-iso27001-soa/pam-sniff-login-governance.md)** — Customer-approved OTP authorization and time-bound JIT controls for support impersonation (GDPR Articles 28, 32 & ISO 27001 A 8.2).
 - **[5G, LTE & SS7 Global Billing Data Governance](./03-iso27001-soa/telecom-5g-billing-data-governance.md)** — Cross-border subscriber telemetry protection, CDR retention automation, and ePrivacy compliance for global telecom operators (GDPR Chapter V & ePrivacy Directive).
+- **[AI-Driven Revenue Dispute Governance](./04-enterprise-risk-register/ai-revenue-dispute-governance.md)** — Deterministic AI guardrails, explainable contract/traffic audit packets, and human-in-the-loop Finance controls (ISO 42001, NIST AI RMF & SOC 2 PI1.1).
+- **[5G SA Traffic Assurance & Splunk QoS Monitoring](./02-nist-csf-mapping/5g-sa-splunk-continuous-monitoring.md)** — Real-time 5G SA traffic reporting, Splunk QoS dashboards, and proactive SLA breach alerting (NIST CSF DE.CM & ISO 27001 A 8.16).
+- **[SS7 GT Spoofing Detection & ClickHouse Security Review](./06-tprm-audit-policies/gt-spoofing-clickhouse-security-assessment.md)** — Telecom signaling fraud detection paired with a full security and data-leakage assessment for onboarding ClickHouse (GSMA FS.11 & ISO 27001 A 5.19).
+
 
 ---
 
