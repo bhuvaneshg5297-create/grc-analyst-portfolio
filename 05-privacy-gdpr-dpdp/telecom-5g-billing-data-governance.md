@@ -17,3 +17,16 @@ Deploying a greenfield 5G billing platform alongside enhancements to legacy LTE 
 ## 4. Output & Business Importance
 - **Deliverables:** Compliant 5G billing data architecture, enhanced SS7 and LTE privacy-aligned billing pipelines, automated CDR retention schedules, and global carrier compliance documentation.
 - **Business Value:** Enabled secure commercial onboarding of tier-one international telecom operators, eliminated cross-border privacy and retention violations, and protected multi-million-dollar clearinghouse settlement streams.
+
+## 5. Security & Control Architecture Flow
+```mermaid
+flowchart LR
+    A[5G / LTE / SS7 Network Signaling & CDRs] --> B[Privacy-by-Design Ingestion Filter]
+    B -->|Strip Non-Essential Signaling PII| C[Pseudonymization Engine\nSUPI / IMSI Tokenization]
+    C --> D[5G & Legacy Billing Rating Engine]
+    D --> E[TAP / BCE Financial Settlement\nGlobal Carrier Reconciliation]
+    D --> F[(Regional Segregated Storage\nCross-Border Residency Enforced)]
+    F --> G{Automated Retention Policy Engine}
+    G -->|Settlement Window Closed| H[Purge Raw Subscriber Telemetry]
+    G -->|Statutory Tax Period| I[Retain Anonymized Financial Records]
+```
