@@ -24,7 +24,7 @@ Welcome to my Governance, Risk, and Compliance (GRC) portfolio. This repository 
 
 ---
 
-## 🛠️ How I Approach GRC (Data-Driven Assurance)
+## 🛠️ How I Approach GRC 
 Too often, GRC becomes a detached box-checking exercise that slows down teams without actually reducing risk. Drawing on 4 years of experience navigating regulated enterprise environments, telecom controls, and fraud governance, I treat compliance as a **practical business enabler**:
 
 - 🎯 **Risk-First Prioritization:** Not every gap carries the same weight. I focus on identifying high-impact vulnerabilities, assigning clear control ownership, and prioritizing remediation based on real business and regulatory risk.
@@ -33,6 +33,17 @@ Too often, GRC becomes a detached box-checking exercise that slows down teams wi
 
 
 ---
+
+## 🏆 Production Security & GRC Case Studies (Telecom & CPaaS SDLC)
+- **[Omnichannel GDPR Consent & Opt-Out Engine](./05-privacy-gdpr-dpdp/cpaas-gdpr-omnichannel-consent.md)** — Privacy-by-Design suppression architecture across SMS, WhatsApp, RCS, Viber, and Email (GDPR Articles 7, 21 & 25).
+- **[Dynamic PII & OTP Masking Engine](./05-privacy-gdpr-dpdp/cpaas-pii-otp-masking.md)** — Partial MSISDN masking and OTP redaction balancing RCA troubleshooting with data minimization (GDPR Article 32, DPDP Act & ISO 27001 A 8.11).
+- **[Enterprise Keycloak OIDC Federation & RBAC](./01-foundations-pack/keycloak-oidc-iam-federation.md)** — Multi-product SSO integration, JWT role mapping, and Single Logout governance (ISO 27001 A 5.15 & NIST CSF PR.AA).
+- **[Greenfield RBAC & Legacy Access Migration](./01-foundations-pack/telecom-rbac-role-engineering.md)** — Role engineering, maker-checker SoD guardrails, and zero-downtime user migration for Roaming and Pricing portals (ISO 27001 A 5.18 & SOC 2 CC6.1).
+- **[Privileged Access Governance & Step-Up MFA](./03-iso27001-soa/pam-sniff-login-governance.md)** — Customer-approved OTP authorization and time-bound JIT controls for support impersonation (GDPR Articles 28, 32 & ISO 27001 A 8.2).
+- **[5G, LTE & SS7 Global Billing Data Governance](./03-iso27001-soa/telecom-5g-billing-data-governance.md)** — Cross-border subscriber telemetry protection, CDR retention automation, and ePrivacy compliance for global telecom operators (GDPR Chapter V & ePrivacy Directive).
+
+---
+
 
 ## 📫 Connect With Me
 - **Email:** bhuvaneshg5297@gmail.com
