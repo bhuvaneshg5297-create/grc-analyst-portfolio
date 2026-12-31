@@ -9,10 +9,10 @@ International SS7 signaling interconnects faced Global Title (GT) spoofing attac
 - **NIST CSF 2.0 (GV.SC — Cybersecurity Supply Chain Risk Management & DE.AE — Adverse Event Analysis):** Governs third-party software security evaluation and real-time threat detection.
 
 ## 3. Approach & End-to-End SDLC Execution
-- **GT Spoofing Detection Logic:** I defined signaling correlation rules comparing incoming SS7 SCCP Global Title origination addresses against authorized roaming partner ranges and subscriber location states, flagging spoofed signaling packets in real time.
-- **New Technology Security Risk Assessment (ClickHouse):** Because ClickHouse was outside the standard enterprise arsenal, I led a targeted security and data leakage review prior to production deployment to protect confidential subscriber IMSIs, MSISDNs, and carrier routing tables.
-- **Data Egress & Hardening Controls:** I enforced strict network segmentation placing ClickHouse inside an isolated internal VPC subnet with zero public internet exposure, disabled external telemetry phoning-home features, mandated TLS encryption in transit, enforced encryption at rest, and restricted query access via RBAC and audit logging.
-- **Fraud & Security Escalation Workflow:** I integrated automated GT spoofing alerts into the Security and Fraud Operations workflow so teams blocked malicious signaling titles immediately.
+- **GT Spoofing Detection Requirements:** I defined functional fraud detection rules requiring real-time comparison of incoming SS7 SCCP Global Title origination addresses against authorized roaming partner ranges and subscriber location states.
+- **New Technology Security Risk Assessment (ClickHouse):** Because ClickHouse was outside the standard enterprise technology stack, I coordinated a security and data leakage risk review with InfoSec and Engineering prior to deployment to safeguard confidential subscriber IMSIs, MSISDNs, and carrier routing data.
+- **Data Egress & Hardening Control Requirements:** I documented mandatory security controls—isolated private VPC deployment with zero public internet exposure, disabled external telemetry callbacks, TLS encryption in transit, encryption at rest, and RBAC-governed query audit logs.
+- **Alerting & Operational UAT:** I validated automated GT spoofing alert workflows during UAT to ensure Fraud and Security Operations teams could identify and block malicious signaling titles immediately.
 
 ## 4. Output & Business Importance
 - **Deliverables:** Real-time SS7 GT Spoofing detection engine, ClickHouse Technology Security Assessment & Hardening Checklist, network isolation architecture, and automated signaling fraud alerts.
