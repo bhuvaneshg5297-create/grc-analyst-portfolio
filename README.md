@@ -1,4 +1,4 @@
-# Technical GRC Analyst Portfolio — Bhuvanesh G
+#  Bhuvanesh Gangeneni - Technical GRC Analyst Portfolio
 
 Welcome to my Governance, Risk, and Compliance (GRC) portfolio. This repository showcases hands-on GRC artifacts, control mappings, risk registers, privacy compliance packages, and audit simulations designed to bridge **enterprise business analysis, data analytics, and information security governance**.
 
